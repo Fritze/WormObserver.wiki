@@ -1,5 +1,5 @@
 # 3D Printing Parts
-<img src="https://github.com/Fritze/WormObserver/blob/master/images_readme/overview_3D_prints.png" alt="Overview 3D prints" width="1024"/>
+<img src="https://github.com/Fritze/WormObserver/blob/master/images_readme/overview_3D_prints.png" alt="Overview 3D prints" width="512"/>
 
 ***
 

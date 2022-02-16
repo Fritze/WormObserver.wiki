@@ -4,6 +4,6 @@
 ***
 
 ### 3 components:
-* 1st sleeve: The part you put onto your eyepiece. Should match the outter diameter of the eyepiece.
+* 1st sleeve ([.STL file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/1stSleeve_46mm.stl) | [https://github.com/Fritze/WormObserver/blob/master/3D_prints/1stSleeve_46mm.f3d](Fusion360 file): The part you put onto your eyepiece. Should match the outter diameter of the eyepiece.
 * 2nd sleeve: The part that is put onto the 1st sleeve. Should match the outter diameter of the 1st sleeve.
 * Camera Mount: Fits the RaspberryPi camera and will be glued onto the 2nd sleeve.

@@ -13,6 +13,6 @@ Fits the RaspberryPi camera and will be glued onto the 2nd sleeve.
 
 ### You will also need:
 * **4x M2 screws**
-* superglue
+* **Super Glue**
 
 ***

@@ -31,7 +31,7 @@ To allow convenient alignment of the camera with respect to the focal plane of t
 
 To allow a maximum of flexibility, the Raspberry Pi can be directly coupled to a [7'' Touchscreen Display](https://www.adafruit.com/product/2718) and a (bluetooth) keyboard.
 Instructions how to do this can be found [here](https://www.instructables.com/Raspberry-Pi-Touchscreen-Setup/) or [here](https://thepihut.com/blogs/raspberry-pi-tutorials/raspberry-pi-7-touch-screen-assembly-guide).
-To protect the display from the potential hazardous environment of a typical benchspace a custom 3D-printable case is available on [thingiverse](https://www.thingiverse.com/thing:1585924).
+To protect the display from the potential hazardous environment of a typical benchspace, we use a 3D-printable case that is available on [thingiverse](https://www.thingiverse.com/thing:1585924).
 
 
 ## Cost estimation 

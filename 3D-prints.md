@@ -24,11 +24,11 @@ Fits the RaspberryPi camera and will be glued onto the 2nd sleeve.
 
 ## Set-up
 
-###Attaching the camera to the Raspberry Pi
+### Attaching the camera to the Raspberry Pi
 
 To allow convenient alignment of the camera with respect to the focal plane of the objective, it is recommended to use the longer connection cable when connecting the camera to the Raspberry Pi.
 
 
-###Aligning the camera
+### Aligning the camera
 
 It is recommended to align the camera via the live preview mode directly within the Raspberry Pi GUI. To allow a maximum of flexibility, the Raspberry Pi can be directly coupled to a 7'' Touchscreen Display and a keyboard. To protect the display from the potential hazardous environment of a typical benchspace a custom 3D-printable case is available on [thingiverse](https://www.thingiverse.com/thing:1585924).

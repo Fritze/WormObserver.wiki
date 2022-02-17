@@ -7,14 +7,14 @@ This is an adapted version of an adapter allowing coupling of a standard Raspber
 
 
 ## 3 components
-* **1st sleeve** ([.STL file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/1stSleeve_46mm.stl) | [Fusion360 file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/1stSleeve_46mm.f3d)):<br/>
+* **1st sleeve** ([.STL file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/1stSleeve_41mm.stl) | [Fusion360 file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/1stSleeve_41mm.f3d)):<br/>
 The part you put onto your eyepiece. Should match the outter diameter of the microscope's eyepiece.
-* **2nd sleeve** ([.STL file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/2ndSleeve_46mm.stl) | [Fusion360 file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/2ndSleeve_46mm.f3d)):<br/>
+* **2nd sleeve** ([.STL file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/2ndSleeve_41mm.stl) | [Fusion360 file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/2ndSleeve_41m.f3d)):<br/>
 The part that is put onto the 1st sleeve. Should match the outter diameter of the 1st sleeve.
-* **Camera Mount** ([.STL file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/CameraMount_46mm.stl) | [Fusion360 file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/CameraMount_46mm.f3d)):<br/>
+* **Camera Mount** ([.STL file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/CameraMount_41mm.stl) | [Fusion360 file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/CameraMount_41mm.f3d)):<br/>
 Fits the RaspberryPi camera and will be glued onto the 2nd sleeve.
 
-* **We also provide a [.gcode file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/WormObserver_complete_ultimaker.gcode) that can directly used for printing all 3 components (i.e. with an Ultimaker printer)**
+* **We also provide a [.gcode file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/WormObserver_41mm.gcode) that can directly used for printing all 3 components (i.e. with an Ultimaker printer)**
 
 ### You will also need
 * **4x M2 screws**

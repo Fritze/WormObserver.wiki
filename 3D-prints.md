@@ -36,14 +36,14 @@ To protect the display from the potential hazardous environment of a typical ben
 
 
 ## Cost estimation 
-### _(excluding the microscope)_
+_(excluding the microscope)_
 
-35$ - Raspberry Pi
+* 35$ - Raspberry Pi
 
-30$ - Raspberry Pi Camera
+* 30$ - Raspberry Pi Camera
 
-3$ - Camera Flex Cable
+* 3$ - Camera Flex Cable
 
-80$ - 7'' Touchscreen Display
+* 80$ - 7'' Touchscreen Display
 
 Total. 148$

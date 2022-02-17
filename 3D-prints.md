@@ -6,7 +6,7 @@
 This is an adapted version of an adapter allowing coupling of a standard Raspberry Pi camera to a Zeiss Stereo Discover V8 microscope. However, by changing the inner diameter of the eyepiece sleeve accordingly, the design can easily adjusted to any other microscope. The design is inspired by [this] (https://www.thingiverse.com/thing:2007339) design, previously published on the open source thingiverse platform. The Raspberry Pi camera can be either glued directly to the printed holder or fixed with screws through the dedicated holes on the camera chip.
 
 
-### 3 components
+## 3 components
 * **1st sleeve** ([.STL file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/1stSleeve_46mm.stl) | [Fusion360 file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/1stSleeve_46mm.f3d)):<br/>
 The part you put onto your eyepiece. Should match the outter diameter of the microscope's eyepiece.
 * **2nd sleeve** ([.STL file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/2ndSleeve_46mm.stl) | [Fusion360 file](https://github.com/Fritze/WormObserver/blob/master/3D_prints/2ndSleeve_46mm.f3d)):<br/>
@@ -22,15 +22,13 @@ Fits the RaspberryPi camera and will be glued onto the 2nd sleeve.
 
 ***
 
+## Set-up
 
-**Set-up**
-
-
-
-***Attaching the camera to the Raspberry Pi***
+###Attaching the camera to the Raspberry Pi***
 
 To allow convenient alignment of the camera with respect to the focal plane of the objective, it is recommended to use the longer connection cable when connecting the camera to the Raspberry Pi.
 
 
-***Aligning the camera***
-It is recommended to align the camera via the live preview mode directly within the Raspberry Pi GUI. To allow a maximum of flexibility, the Rasperry Pi can be directly coupled to a 7'' Touchscreen Display and a keyboard. To protect the display from the potential hazardous environment of a typical benchspace a custom 3D-printable case is available on (thingiverse)[https://www.thingiverse.com/thing:1585924].
+###Aligning the camera***
+
+It is recommended to align the camera via the live preview mode directly within the Raspberry Pi GUI. To allow a maximum of flexibility, the Raspberry Pi can be directly coupled to a 7'' Touchscreen Display and a keyboard. To protect the display from the potential hazardous environment of a typical benchspace a custom 3D-printable case is available on [thingiverse](https://www.thingiverse.com/thing:1585924).

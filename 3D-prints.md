@@ -19,10 +19,6 @@ Fits the RaspberryPi camera and will be glued onto the 2nd sleeve.
 * **4x M2 screws**
 * **Super Glue**
 
-***
-
-## Set-up
-
 ### Putting it all together
 [<img src="https://github.com/Fritze/WormObserver/blob/master/images_readme/tutorial_montage.png" alt="How to put everything together." width="1024"/>](https://github.com/Fritze/WormObserver/blob/master/images_readme/tutorial_montage.png)
 

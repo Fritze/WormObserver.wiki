@@ -19,4 +19,7 @@ Open the terminal on the Raspberry Pi and type the following commands:
 2. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver.py -o WormObserver.py```
 
 ### Set-up ssh to connect to the workstation where your timelapse data should be transferred to.
-In order for the WormObserver GUI to automatically send your files to a workstation for processing, you'll need to establish a ssh connection without password. A good explanation how to do this can be found [here](http://www.linuxproblem.org/art_9.html).
+In order for the WormObserver GUI to automatically send your files to a workstation for processing, you'll need to establish a ssh connection without password from your Raspberry Pi to your workstation. A good explanation how to do this can be found [here](http://www.linuxproblem.org/art_9.html). 
+
+### Start the WormObserver GUI.
+```python3 WormObserver.py```

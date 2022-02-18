@@ -8,11 +8,11 @@ You can do this by typing
 on the command line in the Pi.
 
 ### Install WormObserver specific components
-Open the terminal on the Raspberry Pi and type the following commands:
+Open the t1. erminal on the Raspberry Pi and type the following commands:
 
-1. You'll need to install PyQt5 to display the WormObserver graphical user interface. 
+* You'll need to install PyQt5 to display the WormObserver graphical user interface. 
 ```sudo apt install python3-pyqt5```
 
-2. Download the WormObserver. It consists of two files.
-```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver_gui.ui -o WormObserver_gui.ui```
-```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver.py -o WormObserver.py```
+* Download the WormObserver. It consists of two files.
+1. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver_gui.ui -o WormObserver_gui.ui```
+2. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver.py -o WormObserver.py```

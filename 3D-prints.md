@@ -25,7 +25,7 @@ Fits the RaspberryPi camera and will be glued onto the 2nd sleeve.
 
 ### Attaching the camera to the Raspberry Pi
 
-To allow convenient alignment of the camera with respect to the focal plane of the objective, it is recommended to use [the longer connection cable](https://www.adafruit.com/product/1731) when connecting the camera to the Raspberry Pi.
+To allow convenient alignment of the camera, it is recommended to use [the longer connection cable](https://www.adafruit.com/product/1731) when connecting the camera to the Raspberry Pi.
 
 ### Connecting the screen to the Raspberry Pi
 

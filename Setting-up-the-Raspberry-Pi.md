@@ -22,7 +22,7 @@ Open the terminal on the Raspberry Pi and type the following commands:
 In order for the WormObserver GUI to automatically send your files to a workstation for processing, you'll need to establish a ssh connection without password from your Raspberry Pi to your workstation. A good explanation about how to do this can be found [here](http://www.linuxproblem.org/art_9.html). 
 
 ### Start the WormObserver GUI
-On the command line type ```python3 WormObserver.py```
+On the command line type ```python3 WormObserver.py``` <br/>
 This will start the graphical user interface:
 <img src="https://github.com/Fritze/WormObserver/blob/master/images_readme/GUI.png" alt="Overview GUI" width="1024"/>
 

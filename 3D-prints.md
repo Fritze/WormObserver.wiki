@@ -19,15 +19,15 @@ Fits the RaspberryPi camera and will be glued onto the 2nd sleeve.
 * **4x M2 screws**
 * **Super Glue**
 
-### Putting it all together
+## Putting it all together
 [<img src="https://github.com/Fritze/WormObserver/blob/master/images_readme/tutorial_montage.png" alt="How to put everything together." width="1024"/>](https://github.com/Fritze/WormObserver/blob/master/images_readme/tutorial_montage.png)
 
 
-### Attaching the camera to the Raspberry Pi
+## Attaching the camera to the Raspberry Pi
 
 To allow convenient alignment of the camera, it is recommended to use [the longer connection cable](https://www.adafruit.com/product/1731) when connecting the camera to the Raspberry Pi.
 
-### Connecting the screen to the Raspberry Pi
+## Connecting the screen to the Raspberry Pi
 
 To allow a maximum of flexibility, the Raspberry Pi can be directly coupled to a [7'' Touchscreen Display](https://www.adafruit.com/product/2718) and a (bluetooth) keyboard.
 Instructions how to do this can be found [here](https://www.instructables.com/Raspberry-Pi-Touchscreen-Setup/) or [here](https://thepihut.com/blogs/raspberry-pi-tutorials/raspberry-pi-7-touch-screen-assembly-guide).

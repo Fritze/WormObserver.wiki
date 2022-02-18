@@ -23,6 +23,10 @@ Fits the RaspberryPi camera and will be glued onto the 2nd sleeve.
 
 ## Set-up
 
+### Putting it all together
+<img src="https://github.com/Fritze/WormObserver/blob/master/images_readme/tutorial_montage.tif" alt="How to put everything together." width="1024"/>
+
+
 ### Attaching the camera to the Raspberry Pi
 
 To allow convenient alignment of the camera, it is recommended to use [the longer connection cable](https://www.adafruit.com/product/1731) when connecting the camera to the Raspberry Pi.

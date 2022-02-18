@@ -23,6 +23,6 @@ In order for the WormObserver GUI to automatically send your files to a workstat
 
 ### Start the WormObserver GUI
 On the command line type ```python3 WormObserver.py```
-
+This will start the graphical user interface:
 <img src="https://github.com/Fritze/WormObserver/blob/master/images_readme/GUI.png" alt="Overview GUI" width="1024"/>
 

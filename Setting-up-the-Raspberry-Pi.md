@@ -13,6 +13,7 @@ Open the t1. erminal on the Raspberry Pi and type the following commands:
 * You'll need to install PyQt5 to display the WormObserver graphical user interface. 
 ```sudo apt install python3-pyqt5```
 
-* Download the WormObserver. It consists of two files.
+* Download the WormObserver. It consists of two files that you can download by typing the following two lines:
+
 1. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver_gui.ui -o WormObserver_gui.ui```
 2. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver.py -o WormObserver.py```

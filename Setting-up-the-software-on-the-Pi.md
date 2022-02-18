@@ -1,1 +1,0 @@
-### Set-up the Raspberry Pi operating system

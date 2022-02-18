@@ -1,0 +1,18 @@
+### Getting started with the Raspberry Pi
+Good information on how to get started with a Raspberry Pi can be found [here](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up). If you use a fresh memory card, you can install the Raspberry Pi operating system via the [Raspberry Pi Imager](https://www.raspberrypi.com/software/). 
+
+### First time starting the Pi
+If you've just installed your Pi, change the password, allow SSH and enable the camera port. 
+You can do this by typing 
+> sudo raspi-config 
+on the command line in the Pi.
+
+### Install WormObserver specific components
+Open the terminal on the Raspberry Pi and type the following commands:
+
+1. You'll need to install PyQt5 to display the WormObserver graphical user interface. 
+> sudo apt install python3-pyqt5
+
+2. Download the WormObserver. It consists of two files.
+> curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver_gui.ui -o WormObserver_gui.ui
+> curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver.py -o WormObserver.py

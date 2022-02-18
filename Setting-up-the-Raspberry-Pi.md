@@ -8,12 +8,15 @@ You can do this by typing
 on the command line in the Pi.
 
 ### Install WormObserver specific components
-Open the t1. erminal on the Raspberry Pi and type the following commands:
+Open the terminal on the Raspberry Pi and type the following commands:
 
 * You'll need to install PyQt5 to display the WormObserver graphical user interface. 
 ```sudo apt install python3-pyqt5```
 
-* Download the WormObserver. It consists of two files that you can download by typing the following two lines:
+* Download the WormObserver GUI. It consists of two files that you can download by typing the following two lines:
 
 1. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver_gui.ui -o WormObserver_gui.ui```
 2. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver.py -o WormObserver.py```
+
+### Set-up ssh to connect to the workstation where your timelapse data should be transferred to.
+In order for the WormObserver GUI to automatically send your files to a workstation for processing, you'll need to establish a ssh connection without password. A good explanation how to do this can be found [here](http://www.linuxproblem.org/art_9.html).

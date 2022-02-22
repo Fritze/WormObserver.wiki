@@ -8,10 +8,10 @@ After installing KNIME, you'll have to change your .ini file to increase RAM spa
 For video downsampling inside KNIME you'll need to install [ffmpeg](https://www.ffmpeg.org/).<br/> 
 
 ## Download the KNIME workflow
-The workflow can be downloaded [here](https://github.com/Fritze/WormObserver/blob/master/code/KNIME/WormObserver.knwf).
+The workflow can be downloaded [here](https://github.com/Fritze/WormObserver/blob/master/KNIME/WormObserver.knwf).
 <br/>
 
-We also provide [an additional workflow](https://github.com/Fritze/WormObserver/blob/master/code/KNIME/WormObserver_training_new.knwf) that you can use for training machine learning models to classify segmented bitmasks (e.g. omega turns).
+We also provide [an additional workflow](https://github.com/Fritze/WormObserver/blob/master/KNIME/WormObserver_training_new.knwf) that you can use for training machine learning models to classify segmented bitmasks (e.g. omega turns).
 <br/>
 
 
@@ -28,16 +28,26 @@ Next, go again to ```Help > Install New Software...``` under ```Work with``` and
 
 
 ## Configure the workflow
+![KNIME overview](https://github.com/Fritze/WormObserver/blob/master/images_readme/KNIME_overview.png)
 Generally, the workflow can be used either *while* the acquisition of a timelapse is still ongoing or *after* all movies have been acquired. <br/> These two modes each require a slightly different workflow set-up: <br/><br/>
 If you want to run the workflow in parallel to the aquisition, chose the grey start and end workflows and connect those to the middle part (by connecting the nodes marked in purple to the nodes marked in blue). <br/>
 If your acquisition is done or you want to re-analyze a dataset, connect the light blue workflows to the middle part.
 <br/><br/>
 Some nodes will require configuration prior to running the workflow on your computer.<br/>
-These nodes are marked in red. 
+These nodes are marked in red and you have to double click on them for configuration.
 
 4 nodes will require your input (from left to right):
 * **Java Edit Variable (1)**: Here you'll have to define the framerate (fps) of your incoming videos and also define the fps rate you want to downsample to.
-* **Table Creator**: The IDs of the timelapses you want to analyze (usually named by their data *YYYY-MM-DD_HH_MM_SS*)
+* **Table Creator**: The IDs of the timelapses you want to analyze (usually named *YYYY-MM-DD_HH_MM_SS*)
 * **Java Edit Variable (2)**: The path to the timelapse data. 
-* **
+* **External tool**: Under ```Input Data File``` & ```Output Data File``` you can just give the location of an empty text file that you create, this is just a placeholder. Under ```External Tool``` please provide the location of the ffmpeg software on your computer (e.g. /usr/bin/ffmpeg).
+* **Global thresholder**: Select a threhsold value for segmenting worms. May depend on your micrscopy light source etc. you can check the segmentation results at different steps within the workflow by right clicking on the yellow marked nodes and select "View".
+* **Model Reader**: Please select the location of the pre-trained model for detecting omega turns. We provide one that you can download [here](https://github.com/Fritze/WormObserver/blob/master/KNIME/classification_V5_model.zip).
+
+You start the workflow by right click on the last node within the workflow and select "Excecute".
+
+
+
+
+
 

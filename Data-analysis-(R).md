@@ -77,3 +77,13 @@ Use the [skeletonization.R](https://github.com/Fritze/WormObserver/blob/master/c
 `Rscript skeletonization.R "the location of your raw data folder" "conversion factor" "first timepoint" "last timepoint"`
 e.g. `Rscript skeletonization.R /media/fpreuss/raid5/timelapses/analysis/paper/raw 6.25 1 90`
 <br/>
+
+Results will be saved in the `skeletonized/unfiltered` folder as `ExperimentalCondition_timepoint_skeletonized.rds`
+
+Next, we re-group all skeletonized files (that have been saved individually per timepoint) into one annotation/dataset. <br/>
+Additionally, we only keep skeletons that have been tracked and identified for a defined number of frames.
+<br/>
+**Needed:**<br/>
+* Individual `ExperimentalCondition_timepoint_skeletonized.rds` files for each timepoint as written out by "skeletonization.R"
+* A file that should be named `toprocess_filter_skeletons.txt` and contains the conditions you want to analyze.
+* The minimal frame number (i.e. the minimal number of frames for how long skeletons have to be tracked without interruption)

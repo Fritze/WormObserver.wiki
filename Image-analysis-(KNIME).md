@@ -46,7 +46,7 @@ These nodes are marked in red and you have to double click on them for configura
 
 You start the workflow by right click on the last node within the workflow and select "Excecute".
 <br/>
-Within each timelapse data folder, the KNIME workflow will call a new folder called "analysis" where it will store the zipped csv result files of all analyzed videos in separate folders.
+Within each timelapse folder (as created by the WormObserver GUI), the KNIME workflow will create a new folder called "analysis" where it will store the zipped csv result files of all analyzed videos in separate folders.
 
 
 

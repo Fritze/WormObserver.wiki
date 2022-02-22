@@ -19,7 +19,7 @@ We also provide [an additional workflow](https://github.com/Fritze/WormObserver/
 You'll also need to install KNIME extensions for the workflow to run correctly. <br/> If you open the workflow for the first time, KNIME will automatically ask you to install the missing extensions. <br/> You'll need to install the following: _"Image processing", "Vernalis KNIME nodes", "KNIME external tool support"_<br/><br/>
 
 You'll also need to activate the **ImageJ macro** and the **FMI toolbox**. <br/>
-<br/> Please go to: <br/> ```File > Preferences > Install/Update > Available Software Sites``` enable ```"KNIME Community Extensions (Experimental)"```.
+<br/> Please go to: <br/> ```File > Preferences > Install/Update > Available Software Sites``` and tick the box for ```"KNIME Community Extensions (Experimental)"```.
 <br/> To activate the FMI KNIME toolbox click on ```Add``` and enter ```https://community.knime.org/download/ch.fmi.knime.plugins.update``` under ```location```. Then click on ```Apply and Close```.
 <br/> Then go back to ```Help > Install New Software...``` under ```Work with``` select  ```KNIME Community Extensions (Experimental)``` and check the box for ```KNIME Community Extensions - Image Processing and Analysis``. Click on ```Next>``` at the bottom of the window and proceed with the installation. You'll need to restart KNIME. <br/>
 
@@ -30,4 +30,5 @@ Next, go again to ```Help > Install New Software...``` under ```Work with``` and
 As indicated within the workflow, some nodes will require configuration prior to running the workflow on your computer.<br/>
 These nodes are marked in red. 
 
+Nodes that require your input:
 

@@ -38,7 +38,7 @@ These nodes are marked in red and you have to double click on them for configura
 
 4 nodes will require your input (from left to right):
 * **Java Edit Variable (1)**: Here you'll have to define the framerate (fps) of your incoming videos and also define the fps rate you want to downsample to.
-* **Table Creator**: The IDs of the timelapses you want to analyze (usually named *YYYY-MM-DD_HH_MM_SS*)
+* **Table Creator**: The IDs of the timelapses you want to analyze (usually named *YYYY-MM-DD_HH_MM_SS* as created by the WormObserver GUI)
 * **Java Edit Variable (2)**: The path to the timelapse data. 
 * **External tool**: Under ```Input Data File``` & ```Output Data File``` you can just give the location of an empty text file that you create, this is just a placeholder. Under ```External Tool``` please provide the location of the ffmpeg software on your computer (e.g. /usr/bin/ffmpeg).
 * **Global thresholder**: Select a threshold value for segmenting worms. May depend on your microscopy light source etc. you can check the segmentation results at different steps within the workflow by right clicking on the yellow marked nodes and select "View".

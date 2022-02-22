@@ -1,19 +1,7 @@
 ## Setting up KNIME
 [KNIME](https://www.knime.com/) is open source, available for free and can be downloaded [here](https://www.knime.com/downloads).
 After installing knime, you'll have to change your .ini file to increase RAM space, which we need for tracking. [Here](https://www.knime.com/faq#q4_2) you can find instructions  how to do this. 
-<br/>
-<br/>
-You'll also need to install KNIME extensions. In KNIME go to ```Update > Install new software```.
-<br/>
-<br/>
-You need to install the following packages: _"Image processing", "Vernalis KNIME nodes", "KNIME external tool support"_<br/><br/>
-Please also activate the ImageJ macro. This is a bit more tedious, please bear with me: <br/> ```Under > parameters > Install/update > Available software sites``` enable ```"Community contributions"```. <br/> Then go back to ```install new software > KNIME Community Contributions-Image Processing & Analysis.```<br/>
 
-## Open the WormObserver workflow in KNIME
-The workflow can be downloaded [here](https://github.com/Fritze/WormObserver/blob/master/code/KNIME/WormObserver.knwf).
-<br/>
-<br/>
-We also provide [an additional workflow](https://github.com/Fritze/WormObserver/blob/master/code/KNIME/WormObserver_training_new.knwf) that you can use for training machine learning models to classify segmented bitmasks (e.g. omega turns).
 
 ## Install FFMPEG
 For video downsampling inside KNIME you'll need to install [ffmpeg](https://www.ffmpeg.org/).<br/>
@@ -22,3 +10,22 @@ Once installed, change the filepath that points to the ffmpeg installation withi
 <br/>
 You'll also need to change the random forest node to point towards the right model that can be downloaded here. 
  
+
+## Open the WormObserver workflow in KNIME
+The workflow can be downloaded [here](https://github.com/Fritze/WormObserver/blob/master/code/KNIME/WormObserver.knwf).
+<br/>
+<br/>
+We also provide [an additional workflow](https://github.com/Fritze/WormObserver/blob/master/code/KNIME/WormObserver_training_new.knwf) that you can use for training machine learning models to classify segmented bitmasks (e.g. omega turns).
+<br/>
+<br/>
+You'll also need to install KNIME extensions for the workflow to run correctly. <br/> If you open the workflow for the first time, KNIME will automatically ask you to install the missing extensions. <br/> You'll need to install the following:_"Image processing", "Vernalis KNIME nodes", "KNIME external tool support"_<br/><br/>
+
+You'll also need to activate the **ImageJ macro** and the **FMI toolbox**. <br/>
+<br/> Please go to: <br/> ```File > Preferences > Install/Update > Available Software Sites``` enable ```"KNIME Community Extensions (Experimental)"```.
+<br/> To activate the FMI KNIME toolbox click on ```Add``` and enter ```https://community.knime.org/download/ch.fmi.knime.plugins.update``` under ```location```. Then click on ```Apply and Close```.
+<br/> Then go back to ```Help > Install New Software...``` under ```Work with``` select  ```KNIME Community Extensions (Experimental)``` and check the box for ```KNIME Community Extensions - Image Processing and Analysis``. Click on ```Next>``` at the bottom of the window and proceed with the installation. You'll need to restart KNIME. <br/>
+
+Next, again ```Help > Install New Software...``` under ```Work with``` and select the FMI site and check the box for ```Uncategorized``` and proceed with the installation as before. Now you'll have all necessary components ready and the workflow shouldn't throw any errors. <br/>
+
+
+

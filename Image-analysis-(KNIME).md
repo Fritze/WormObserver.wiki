@@ -1,5 +1,6 @@
 ## Setting up KNIME
 [KNIME](https://www.knime.com/) is open source, available for free and can be downloaded [here](https://www.knime.com/downloads). It is a modular data analysis tool that allows users to build software workflows through a graphical user interface and is therefore useful for image analysis projects that involve a lot of images (i.e. comparable to [CellProfiler](https://cellprofiler.org/)). <br/><br/>
+
 After installing KNIME, you'll have to change your .ini file to increase RAM space, which we need for tracking. [Here](https://www.knime.com/faq#q4_2) you can find instructions  how to do this. 
 
 
@@ -27,8 +28,16 @@ Next, go again to ```Help > Install New Software...``` under ```Work with``` and
 
 
 ## Configure the workflow
-As indicated within the workflow, some nodes will require configuration prior to running the workflow on your computer.<br/>
+Generally, the workflow can be used either *while* the acquisition of a timelapse is still ongoing or *after* all movies have been acquired. <br/> These two modes each require a slightly different workflow set-up: <br/><br/>
+If you want to run the workflow in parallel to the aquisition, chose the grey start and end workflows and connect those to the middle part (by connecting the nodes marked in purple to the nodes marked in blue). <br/>
+If your acquisition is done or you want to re-analyze a dataset, connect the light blue workflows to the middle part.
+<br/><br/>
+Some nodes will require configuration prior to running the workflow on your computer.<br/>
 These nodes are marked in red. 
 
-Nodes that require your input:
+4 nodes will require your input (from left to right):
+* **Java Edit Variable (1)**: Here you'll have to define the framerate (fps) of your incoming videos and also define the fps rate you want to downsample to.
+* **Table Creator**: The IDs of the timelapses you want to analyze (usually named by their data *YYYY-MM-DD_HH_MM_SS*)
+* **Java Edit Variable (2)**: The path to the timelapse data. 
+* **
 

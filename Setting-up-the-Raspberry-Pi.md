@@ -15,8 +15,8 @@ Open the terminal on the Raspberry Pi and type the following commands:
 
 * Download the WormObserver GUI. For this, your Pi needs to be connected to the internet. <br/> We will need to download two files:
 
-1. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver_gui.ui -o WormObserver_gui.ui```
-2. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/code/WormObserver_software/WormObserver.py -o WormObserver.py```
+1. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/PI/GUI/WormObserver_gui.ui -o WormObserver_gui.ui```
+2. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/PI/GUI/WormObserver.py -o WormObserver.py```
 
 ### Set-up ssh to connect to your workstation
 In order for the WormObserver GUI to automatically send your files to a workstation for processing, you'll need to establish a ssh connection without password from your Raspberry Pi to your workstation. A good explanation about how to do this can be found [here](http://www.linuxproblem.org/art_9.html). 

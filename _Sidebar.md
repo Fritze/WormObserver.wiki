@@ -1,0 +1,5 @@
+* [Home](https://github.com/Fritze/WormObserver/wiki)
+* [3D prints](https://github.com/Fritze/WormObserver/wiki/3D-prints)
+* [Setting up the Raspberry Pi](https://github.com/Fritze/WormObserver/wiki/Setting-up-the-Raspberry-Pi)
+* [Image analysis (KNIME)](https://github.com/Fritze/WormObserver/wiki/Image-analysis-(KNIME))
+* [Data analysis (R)](https://github.com/Fritze/WormObserver/wiki/Data-analysis-(R))

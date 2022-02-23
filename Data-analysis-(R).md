@@ -84,6 +84,7 @@ e.g. `Rscript skeletonization.R /media/fpreuss/raid5/timelapses/analysis/paper/r
 
 Results will be saved in the `skeletonized/unfiltered` folder as `"ExperimentalCondition"_"timepoint"_skeletonized.rds`
 
+> Note: This step might take a while.
 ***
 
 Next, we re-group all skeletonized files (that have been saved individually per timepoint) into one annotation/dataset. <br/>

@@ -1,6 +1,8 @@
 ### Getting started with the Raspberry Pi
 Good information on how to get started with a Raspberry Pi can be found [here](https://projects.raspberrypi.org/en/projects/raspberry-pi-setting-up). If you use a fresh memory card, you can install the Raspberry Pi operating system via the [Raspberry Pi Imager](https://www.raspberrypi.com/software/). 
 
+An excellent overview of examples for using the Rasperry Pi as a research tool and instructions on how to get started with the Pi, can be found [here](https://raspberrypi-guide.github.io) or [in the associated paper](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/2041-210X.13652) by Jolle W. Jolles. 
+
 ### First time starting the Pi
 If you've just installed your Pi, change the password, allow SSH and enable the camera port. 
 You can do this by typing 

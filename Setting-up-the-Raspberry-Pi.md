@@ -21,6 +21,8 @@ Open the terminal on the Raspberry Pi and type the following commands:
 2. ```curl https://raw.githubusercontent.com/Fritze/WormObserver/master/PI/GUI/WormObserver.py -o WormObserver.py```
 
 ### Set-up ssh to connect to your workstation
+> You can also omit this step. In that case, make sure to tick the "Keep videos on raspberry pi" option. Files will remain on the Pi and you can transfer them manually. <br/>(make sure to have enough space on your SD card)
+
 In order for the WormObserver GUI to automatically send your files to a workstation for processing, you'll need to establish a ssh connection without password from your Raspberry Pi to your workstation. A good explanation about how to do this can be found [here](http://www.linuxproblem.org/art_9.html). 
 
 ### Start the WormObserver GUI

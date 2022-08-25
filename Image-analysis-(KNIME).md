@@ -1,5 +1,7 @@
 ## Setting up KNIME
-[KNIME](https://www.knime.com/) (pronounced naɪm), is open source, available for free and can be downloaded [here](https://www.knime.com/downloads). It is a modular data analysis tool that allows users to build software workflows through a graphical user interface and is therefore useful for image analysis projects that involve a lot of images (i.e. comparable to [CellProfiler](https://cellprofiler.org/)). <br/><br/>
+[KNIME](https://www.knime.com/) (pronounced naɪm), is open source, available for free and can be downloaded [here](https://www.knime.com/downloads). It is a modular data analysis tool that allows users to build software workflows through a graphical user interface and is therefore useful for image analysis projects that involve a lot of images (i.e. comparable to [CellProfiler](https://cellprofiler.org/)). 
+> Please note: While KNIME offers licenses for running their software on servers and the cloud, _all_ software components used in this paper are _free_ and can be used without the need for a KNIME license.
+<br/><br/>
 
 After installing KNIME, you'll have to change your .ini file to increase RAM space, which we need for tracking. <br/> [Here](https://www.knime.com/faq#q4_2) you can find instructions  how to do this. 
 > We set the allocated RAM space to 50GB for tracking 8min long videos.
